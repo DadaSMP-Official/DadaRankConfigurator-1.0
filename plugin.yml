@@ -1,0 +1,13 @@
+name: DadaRankConfigurator
+version: 1.0.0
+main: it.dadasmp.rankconfig.DadaRankConfigurator
+api-version: "1.20"
+author: DadaSMP
+depend: [LuckPerms]
+commands:
+  dadaranks:
+    description: Riapplica i permessi LuckPerms dei rank DadaSMP.
+    usage: /dadaranks
+permissions:
+  dadarankconfig.admin:
+    default: op
